@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Operations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CRUD Operations</h1>
+        
+        <div class="form-container">
+            <input type="hidden" id="editIndex" value="-1">
+            <input type="text" id="itemInput" placeholder="Enter item name">
+            <input type="text" id="descriptionInput" placeholder="Enter description">
+            <button onclick="handleSubmit()" id="submitBtn">Add Item</button>
+        </div>
+
+        <div class="items-container">
+            <h2>Items List</h2>
+            <div id="itemsList"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
